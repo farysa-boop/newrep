@@ -12,3 +12,6 @@ def func3():
 
 def func4():
     print("4 func")
+
+def func5():
+    print("5 func")
