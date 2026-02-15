@@ -6,3 +6,9 @@ def func1():
 
 def func2():
     print("second function")
+
+def func3():
+    print("3 func")
+#
+# def func4():
+#     print("4 func")
