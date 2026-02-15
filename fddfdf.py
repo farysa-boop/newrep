@@ -9,6 +9,6 @@ def func2():
 
 def func3():
     print("3 func")
-#
-# def func4():
-#     print("4 func")
+
+def func4():
+    print("4 func")
